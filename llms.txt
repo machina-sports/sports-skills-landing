@@ -1,0 +1,22 @@
+# sports-skills
+
+> sports-skills is a set of open-source agent skills that give any AI agent live sports data: scores, schedules, standings, stats, odds and news, across football, NBA, NFL, F1 and about twenty more sports. Built by Machina Sports. The open skills use public feeds and need no API key.
+
+This page (go.sports-skills.sh) is the landing page. The catalog of skills lives on sports-skills.sh.
+
+## Start here
+
+- [Skill catalog](https://sports-skills.sh/): every skill, its commands and how to install it
+- [Catalog index for AI assistants](https://sports-skills.sh/llms.txt): one line per skill
+- [Machine-readable catalog](https://sports-skills.sh/skills.json): skills and commands as JSON
+- [Source code](https://github.com/machina-sports/sports-skills): MIT-licensed repository
+
+## Install
+
+- All open skills: `npx skills add machina-sports/sports-skills`
+- Python package and CLI: `pip install sports-skills`
+
+## Related
+
+- [Machina Sports](https://machina.gg/): the platform behind sports-skills
+- [SportsClaw](https://sportsclaw.gg/): personal sports AI agent built on these skills
